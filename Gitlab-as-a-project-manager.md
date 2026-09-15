@@ -43,10 +43,13 @@ Bold | strikeout | Bold Italic | 12345.67
 <ul class="contains-task-list">
 <li class="task-list-item" data-task=" "><input class="task-list-item-checkbox" type="checkbox">Item 1</li>
 <li class="task-list-item" data-task=" "><input class="task-list-item-checkbox" type="checkbox">Item 2</li>
-<li class="task-list-item" data-task=" "><input class="task-list-item-checkbox" type="checkbox">Item</li>
+<li class="task-list-item" data-task=" "><input class="task-list-item-checkbox" type="checkbox">Item 3</li>
 </ul>
-</blockquote>> 
-> # Heading 1
+</blockquote>>
+> 
+
+# Heading 1
+
 > 
 > * **Bold**
 > * _Italics_
